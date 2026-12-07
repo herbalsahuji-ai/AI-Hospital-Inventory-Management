@@ -1,0 +1,9 @@
+Recommendation_ID,Source_Branch_ID,Source_Branch,Destination_Branch_ID,Destination_Branch,Medicine_ID,Medicine_Name,Batch_ID,Recommended_Transfer_Qty,Reason,Priority,Status
+TR-20260901-01,BR001,Central Hospital Pharmacy,BR002,Northside Clinic Pharmacy,MED004,Paracetamol 500mg (N02BE),BAT-N02BE-01-A,150,Severe stock shortage at Northside Clinic (Closing Stock < 10) vs Overstock at Central Hospital.,URGENT,PENDING_APPROVAL
+TR-20260901-02,BR001,Central Hospital Pharmacy,BR003,Eastside Community Pharmacy,MED007,Salbutamol Inhaler 100mcg (R03),BAT-R03-01-A,40,FEFO optimization: Batch expiring in 44 days with low burn rate at Hub.,HIGH,PENDING_APPROVAL
+TR-20260901-03,BR004,Emergency Specialty Pharmacy,BR002,Northside Clinic Pharmacy,MED001,Diclofenac 50mg (M01AB),BAT-M01AB-04-A,60,High spike in seasonal usage forecast for Northside Clinic.,MEDIUM,APPROVED
+TR-20260901-04,BR001,Central Hospital Pharmacy,BR004,Emergency Specialty Pharmacy,MED005,Diazepam 5mg (N05B),BAT-N05B-01-B,30,Rebalancing stock levels to meet minimum safety thresholds.,MEDIUM,COMPLETED
+TR-20260901-05,BR003,Eastside Community Pharmacy,BR001,Central Hospital Pharmacy,MED008,Cetirizine 10mg (R06),BAT-R06-03-A,80,Consolidation of near-expiry stock to high-volume central hub.,HIGH,PENDING_APPROVAL
+TR-20260901-06,BR001,Central Hospital Pharmacy,BR002,Northside Clinic Pharmacy,MED002,Ibuprofen 400mg (M01AE),BAT-M01AE-01-B,100,Preventive restocking prior to projected weekend shortage.,LOW,PENDING_APPROVAL
+TR-20260901-07,BR002,Northside Clinic Pharmacy,BR004,Emergency Specialty Pharmacy,MED003,Aspirin 300mg (N02BA),BAT-N02BA-02-A,50,Emergency re-allocation due to sudden surge in trauma department demand.,URGENT,IN_TRANSIT
+TR-20260901-08,BR001,Central Hospital Pharmacy,BR003,Eastside Community Pharmacy,MED006,Zolpidem 10mg (N05C),BAT-N05C-01-A,25,Stock level balance optimization across primary clinics.,LOW,COMPLETED

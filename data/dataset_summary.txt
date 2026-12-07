@@ -1,0 +1,51 @@
+================================================================================
+PHARMA TRACE AI - DATASET SUMMARY & ARCHITECTURE DOCUMENTATION
+================================================================================
+
+1. OVERVIEW
+This dataset package transforms raw daily pharmaceutical sales records into a 
+multi-branch enterprise inventory, demand forecasting, FEFO dispatch, and AI-driven 
+inter-branch transfer recommendation system.
+
+2. INCLUDED CSV FILES
+--------------------------------------------------------------------------------
+File Name                       Rows       Description
+--------------------------------------------------------------------------------
+pharma_inventory_daily.csv      26,752     Main daily inventory tracking per batch, branch, 
+                                           and medicine (Stock, FEFO, Expiry, Alerts).
+pharma_daily_usage.csv          16,848     Historical medicine consumption records 
+                                           structured for AI/ML time-series demand models.
+transfer_recommendations.csv    8          AI-generated inter-branch rebalancing 
+                                           and stock shortage recommendations.
+medicine_master.csv             8          Catalog of pharmaceutical products with 
+                                           categories, codes, and prices.
+branch_master.csv               4          Hospital and clinic network branch registry.
+dataset_summary.txt             --         Documentation and SQLite implementation guide.
+
+3. SCHEMA & MAIN DATASET FIELDS (pharma_inventory_daily.csv)
+- Date: Transaction / Snapshot date
+- Branch_ID: Identifier for hospital branch (BR001 to BR004)
+- Medicine_ID: Identifier for medicine item (MED001 to MED008)
+- Medicine_Name: Descriptive name of the pharmaceutical product
+- Category: ATC code category (M01AB, M01AE, N02BA, N02BE, N05B, N05C, R03, R06)
+- Batch_ID: Specific manufacturer batch tracking ID
+- Opening_Stock: Stock available at start of day
+- Received_Quantity: New inventory received during the day
+- Used_Quantity: Units dispensed / prescribed during the day
+- Closing_Stock: Remaining stock at end of day
+- Expiry_Date: Expiry date of the batch
+- Days_To_Expiry: Days remaining before product expiry
+- Minimum_Stock_Level: Reorder / Safety threshold
+- Low_Stock: Binary flag ('YES' / 'NO') indicating stock below safety limit
+- Stockout_Risk: Risk assessment level ('LOW', 'MEDIUM', 'HIGH')
+- Expiry_Status: Status ('GOOD', 'NEAR EXPIRY', 'EXPIRED')
+- FEFO_Priority: First-Expiry-First-Out dispatch priority (1 = Highest)
+- Unit_Price: Price per unit in currency
+- Estimated_Stock_Value: Total financial value of closing stock
+
+4. NEXT STEPS FOR PROJECT INTEGRATION
+Step 1: Save these CSV files in your project directory under a `./data/` folder.
+Step 2: Run SQLite creation script to load CSV files into `pharma_trace.db`.
+Step 3: Connect Streamlit dashboard widgets to query SQLite views for Alerts, 
+        FEFO Dispatch, AI Forecasts, and Inter-Branch Transfers.
+================================================================================

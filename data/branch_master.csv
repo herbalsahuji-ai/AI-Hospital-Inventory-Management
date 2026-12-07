@@ -1,0 +1,5 @@
+Branch_ID,Branch_Name,Location,Type
+BR001,Central Hospital Pharmacy,Downtown Main Campus,Hub
+BR002,Northside Clinic Pharmacy,North Wing Suburb,Spoke
+BR003,Eastside Community Pharmacy,East District,Spoke
+BR004,Emergency Specialty Pharmacy,South Care Block,Spoke

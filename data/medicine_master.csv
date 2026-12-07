@@ -1,0 +1,9 @@
+Medicine_ID,Category,Name,Unit_Price,Description
+MED001,M01AB,Diclofenac 50mg,12.5,Anti-inflammatory / Analgesic
+MED002,M01AE,Ibuprofen 400mg,8.0,Anti-inflammatory / Pain Reliever
+MED003,N02BA,Aspirin 300mg,5.0,Analgesic / Antipyretic
+MED004,N02BE,Paracetamol 500mg,4.5,Analgesic / Fever Reducer
+MED005,N05B,Diazepam 5mg,22.0,Anxiolytic / Sedative
+MED006,N05C,Zolpidem 10mg,35.0,Hypnotic / Sedative
+MED007,R03,Salbutamol Inhaler 100mcg,150.0,Bronchodilator / Asthma Care
+MED008,R06,Cetirizine 10mg,6.0,Antihistamine / Allergy Relief
